@@ -1,0 +1,10 @@
+# 인증서·비밀키는 서버 PC에만 둠 (README의 '인증서' 참고)
+*.pem
+*.key
+*.pfx
+
+# 실행 로그
+server.log
+*.log
+
+__pycache__/
